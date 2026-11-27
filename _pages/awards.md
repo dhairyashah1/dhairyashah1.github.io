@@ -1,8 +1,9 @@
 ---
 layout: page
 permalink: /awards/
-title: Awards & Media
-description: Selected honors, fellowships, and media coverage of my research and collaborations.
+title: Awards, Media & Invited Talks
+nav_title: Awards & Media
+description: Selected honors and fellowships, media coverage of my research and collaborations, and invited talks.
 nav: true
 nav_order: 4
 ---
@@ -137,6 +138,31 @@ nav_order: 4
     <div class="award-card-meta"><span class="award-icon"><i class="ti ti-news" aria-hidden="true"></i></span><time class="award-year" datetime="2025-08-21">21 August 2025</time></div>
     <h3><a href="https://www.comp.nus.edu.sg/features/reimagining-connectivity-how-audiocast-delivers-ultra-low-power-wireless-communication-at-scale/" target="_blank" rel="noopener noreferrer">Reimagining Connectivity: How AudioCast Delivers Ultra-Low-Power Wireless Communication at Scale</a></h3>
     <p class="award-detail">Our featured work on <a href="https://dl.acm.org/doi/10.1145/3729471" target="_blank" rel="noopener noreferrer">AudioCast</a>: Long-range, Microwatt-scale, Beyond-backscatter Transmitters. Published in IMWUT 2025 (Distinguished Paper Award)</p>
+    <span class="award-provider award-provider-research">NUS Computing</span>
+  </article>
+</div>
+
+<h2 id="invited-talks" class="featured-media-heading">Invited Talks</h2>
+
+<div class="awards-grid">
+  <article class="award-card">
+    <div class="award-card-meta"><span class="award-icon"><i class="ti ti-microphone" aria-hidden="true"></i></span><span class="award-year">2026</span></div>
+    <h3>Going Beyond the Delegation Architecture of Low-power Wireless Communication</h3>
+    <p class="award-detail">Systems and Networking Area Seminar on <a href="{{ '/projects/m2/' | relative_url }}">M²</a></p>
+    <span class="award-provider award-provider-research">NUS Computing</span>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card-meta"><span class="award-icon"><i class="ti ti-microphone" aria-hidden="true"></i></span><span class="award-year">2026</span></div>
+    <h3>Standalone Microwatt Connectivity for a Battery-free World</h3>
+    <p class="award-detail">Three Minute Thesis (3MT) at the ACM S3 Workshop</p>
+    <span class="award-provider award-provider-conference">ACM MobiCom '26</span>
+  </article>
+
+  <article class="award-card">
+    <div class="award-card-meta"><span class="award-icon"><i class="ti ti-microphone" aria-hidden="true"></i></span><span class="award-year">2025</span></div>
+    <h3>Enabling Ubiquitous Connectivity for Embedded Systems through Audio Broadcasting Low-power Tags</h3>
+    <p class="award-detail">Systems and Networking Area Seminar on <a href="{{ '/projects/audiocast/' | relative_url }}">AudioCast</a></p>
     <span class="award-provider award-provider-research">NUS Computing</span>
   </article>
 </div>

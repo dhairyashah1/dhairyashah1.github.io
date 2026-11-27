@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-awards-amp-media",
-          title: "Awards &amp; Media",
-          description: "Selected honors, fellowships, and media coverage of my research and collaborations.",
+        },{id: "nav-awards-media-amp-invited-talks",
+          title: "Awards, Media &amp; Invited Talks",
+          description: "Selected honors and fellowships, media coverage of my research and collaborations, and invited talks.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/awards/";
